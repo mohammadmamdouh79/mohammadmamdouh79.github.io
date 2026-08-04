@@ -118,6 +118,21 @@
             margin-bottom: 15px;
         }
 
+        /* Title + Icon Wrapper */
+        .game-title-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .game-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
         .badge {
             background-color: var(--badge-bg);
             color: #000;
@@ -135,7 +150,6 @@
 
         .game-card h3 {
             font-size: 1.5rem;
-            margin-bottom: 10px;
         }
 
         .game-card p {
@@ -216,7 +230,11 @@
             <div class="game-card">
                 <div>
                     <div class="card-header">
-                        <h3>CryptoMaster</h3>
+                        <div class="game-title-wrapper">
+                            <!-- CryptoMaster Icon Placeholder -->
+                            <img src="https://via.placeholder.com/40" alt="CryptoMaster Icon" class="game-icon">
+                            <h3>CryptoMaster</h3>
+                        </div>
                         <span class="badge available">Live</span>
                     </div>
                     <p>Enter the world of crypto puzzles! An addictive challenge designed to keep you engaged while testing your strategic skills.</p>
@@ -230,7 +248,9 @@
             <div class="game-card">
                 <div>
                     <div class="card-header">
-                        <h3>Pixelartist</h3>
+                        <div class="game-title-wrapper">
+                            <h3>Pixelartist</h3>
+                        </div>
                         <span class="badge">Coming Soon</span>
                     </div>
                     <p>Unleash your creativity! Recreate stunning photos by tracing distinct colored paths with specific lengths. A unique blend of puzzle-solving and digital art creation.</p>
